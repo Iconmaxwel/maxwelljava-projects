@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/console.java/console.java.iml" filepath="$PROJECT_DIR$/console.java/console.java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/data types/data types.iml" filepath="$PROJECT_DIR$/data types/data types.iml" />
+      <module fileurl="file://$PROJECT_DIR$/max java.iml" filepath="$PROJECT_DIR$/max java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/operators/operators.iml" filepath="$PROJECT_DIR$/operators/operators.iml" />
+      <module fileurl="file://$PROJECT_DIR$/switch case/switch case.iml" filepath="$PROJECT_DIR$/switch case/switch case.iml" />
+    </modules>
+  </component>
+</project>
